@@ -29,6 +29,8 @@ correctamente hacia el servidor web configurado.
 Como primer paso se configuró manualmente la interfaz de red del
 servidor web mediante Netplan, asignando la IP estática correspondiente
 dentro del segmento proporcionado para el grupo.
+<img width="962" height="196" alt="22  ping web - dns (grupal)" src="https://github.com/user-attachments/assets/2961e680-87ae-40d2-825f-44be4b97fef0" />
+<img width="961" height="401" alt="20  Configuración yaml web (grupal)" src="https://github.com/user-attachments/assets/d343b769-7e5f-4dbe-aaab-4c84a8d890bc" />
 
 La dirección asignada al servidor web fue:
 
@@ -54,6 +56,9 @@ web ya pertenecía correctamente a la red grupal.
 
 Una vez configurada la red, se realizaron pruebas de conectividad usando
 `ping` hacia la IP del compañero responsable del DNS (`10.140.170.200`).
+
+<img width="962" height="196" alt="22  ping web - dns (grupal)" src="https://github.com/user-attachments/assets/9ec839d0-303c-475f-959a-e54762307559" />
+
 
 Los resultados fueron exitosos, mostrando 0% de pérdida de paquetes y
 tiempos de respuesta estables, confirmando que ambas máquinas podían
@@ -109,6 +114,8 @@ solicitudes realizadas tanto por IP como por nombre de dominio.
 
 Luego se verificó la sintaxis de Nginx mediante `sudo nginx -t`,
 obteniendo como resultado:
+<img width="969" height="80" alt="24  nginx -t (grupal)" src="https://github.com/user-attachments/assets/6fadf206-8e93-4b16-80aa-fb6a5a454d95" />
+
 
 `syntax is ok`\
 `test is successful`
@@ -146,6 +153,9 @@ Finalmente, se realizaron pruebas desde navegador utilizando:
 
 En ambos casos el sistema mostró correctamente la página configurada,
 desplegando el mensaje:
+
+<img width="960" height="334" alt="25  navegador funcionando (grupal)" src="https://github.com/user-attachments/assets/94b8e551-516c-4d26-b914-6c6393bba0ba" />
+
 
 **Bienvenido a www.los-pepes.red**\
 **Servidor Web funcionando correctamente**\
